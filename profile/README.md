@@ -1,5 +1,12 @@
 <div align="center">
   <img src="https://shieldcn.dev/header/gradient.svg?title=Sumox+Studios&subtitle=Custom+Minecraft+plugins+crafted+to+upgrade+your+server+experience.&mode=dark&image=https%3A%2F%2Fi.ibb.co%2FtjLpHmP%2Fjay-bhadreshwara-zw-Il-z0-QRz-Y-unsplash.jpg&overlay=0.85" alt="Sumox Studios — Custom Minecraft plugins crafted to upgrade your server experience." width="100%" />
+
+  <br />
+  <br />
+
+  <a href="https://github.com/orgs/Sumox-Studios/repositories"><img src="https://shieldcn.dev/badge/dynamic/json.svg?url=https%3A%2F%2Fapi.github.com%2Forgs%2FSumox-Studios&query=%24.public_repos&label=repositories&logo=github&mode=dark" alt="Public repositories" /></a>
+  <a href="https://github.com/Sumox-Studios"><img src="https://shieldcn.dev/badge/dynamic/json.svg?url=https%3A%2F%2Fapi.github.com%2Forgs%2FSumox-Studios&query=%24.followers&label=followers&logo=github&mode=dark" alt="Followers" /></a>
+  <img src="https://shieldcn.dev/views/user/Sumox-Studios.svg?label=profile%20views&mode=dark" alt="Profile views" />
 </div>
 
 ## 👋 Welcome to Sumox Studios
